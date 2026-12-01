@@ -64,20 +64,6 @@
 
 ### Python 문법 및 자료구조
 
-- [Python 공식 튜토리얼](https://docs.python.org/ko/3/tutorial/)
-- [Python 자료구조](https://docs.python.org/ko/3/tutorial/datastructures.html)
-- [collections](https://docs.python.org/ko/3/library/collections.html)
-- [itertools](https://docs.python.org/ko/3/library/itertools.html)
-- [heapq](https://docs.python.org/ko/3/library/heapq.html)
-- [bisect](https://docs.python.org/ko/3/library/bisect.html)
-
-### 알고리즘 학습
-
-- [프로그래머스 코딩테스트 문제](https://school.programmers.co.kr/learn/challenges)
-- [백준 온라인 저지](https://www.acmicpc.net/)
-- [백준 단계별 문제](https://www.acmicpc.net/step)
-- [바킹독 알고리즘 강의](https://blog.encrypted.gg/)
-- [CP-Algorithms](https://cp-algorithms.com/)
 
 ### PCCP 시험 준비
 
